@@ -68,4 +68,4 @@ sudo restart ironmq
 sudo restart ironauth
 ```
 
-See [Upgrading](upgrading.md) for instructions on how to upgrade to a newer version.
+See [Upgrading] for instructions on how to upgrade to a newer version.
