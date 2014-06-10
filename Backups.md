@@ -1,5 +1,3 @@
-# Creating backups of your data
-
 CAUTION: Hot backups are currently not supported, you must stop the services before backing up. 
 
 ## 1. Stop services
