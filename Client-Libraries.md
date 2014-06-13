@@ -8,9 +8,9 @@ Prepare your client environment: http://dev.iron.io/mq/reference/configuration/
 
 2) Pick a library (note: these are being developed alongside mq v3 and aren't "production" perfect yet):
 
-Go (recommended at the moment): https://github.com/iron-io/iron_go3
-.Net: https://github.com/iron-io/iron_dotnet/tree/v3
-Ruby: (note: don't use gem install from README) https://github.com/iron-io/iron_dotnet/tree/v3
+* Go (recommended at the moment): https://github.com/iron-io/iron_go3
+* .Net: https://github.com/iron-io/iron_dotnet/tree/v3
+* Ruby: (note: don't use gem install from README) https://github.com/iron-io/iron_dotnet/tree/v3
 
 # SQS support
 
