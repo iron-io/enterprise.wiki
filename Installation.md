@@ -53,7 +53,9 @@ data directory.
 
 - edit ironauth/config.json and/or ironmq/config.json
 
-Note: be sure super_user.token from ironauth config matches super_token in ironmq config. 
+Note: be sure super_user.token from ironauth config matches super_token in ironmq config.
+
+Also note: For this pre-release version of v3, IronMQ and IronAuth will both default to sending logs to Iron.io's internal tools in order to improve our product. We would appreciate keeping this turned on, however, it can easily be turned off from the config file by removing "stathat" and setting "logging":"to" to "stdout/stderr". Rest assured we are only collecting metadata and anything that might go wrong (it happens!). Thanks!
 
 ### 6. Ready for production? Setup upstart
 
